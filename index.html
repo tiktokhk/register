@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>免費上架抖音團購商城｜餐飲酒店專屬代辦</title>
+  <meta name="description" content="免費上架抖音團購商城。$0上架費、7–14日上線、T+7回款。一站式短片＋直播＋團購推廣，幫餐廳酒店即時引流。WhatsApp：9666 5858。">
+  <style>
+    :root{
+      --bg:#0b0b0b; --card:#121212; --muted:#9aa0a6; --text:#ffffff;
+      --accent:#25D366; /* WhatsApp 綠 */ --accent-2:#00f0a8;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang HK","Heiti TC","Microsoft JhengHei",Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:auto;padding:20px}
+    header{padding:28px 0 12px;border-bottom:1px solid #242424}
+    .brand{font-size:28px;font-weight:800}
+    .sub{color:var(--muted)}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:24px 0}
+    .poster{background:var(--card);border:1px solid #242424;border-radius:16px;padding:12px}
+    .poster .frame{width:100%;height:82vh;display:flex;align-items:center;justify-content:center;background:#111;border-radius:10px;overflow:hidden}
+    .poster img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+    .poster .dl{display:flex;gap:8px;margin-top:10px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:14px 18px;border-radius:12px;font-weight:700;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+    .btn-primary:hover{filter:brightness(1.08)}
+    .btn-ghost{border-color:#303030;color:#ddd}
+    .kpis,.grid{display:grid;gap:14px}
+    .kpis{grid-template-columns:repeat(3,1fr);margin-top:10px}
+    .kpi{background:var(--card);border:1px solid #242424;border-radius:14px;padding:14px}
+    .kpi b{font-size:20px}
+    .lead{font-size:18px;color:#e8eaed}
+    .tick{color:var(--accent-2);font-weight:800;margin-right:6px}
+    .sec{padding:28px 0;border-top:1px solid #242424}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);border:1px solid #242424;border-radius:14px;padding:18px}
+    .list{margin:0;padding-left:1.1em}
+    .list li{margin:.25rem 0}
+    footer{color:#9aa0a6;padding:30px 0;text-align:center;font-size:13px}
+    .badge{display:inline-block;padding:4px 8px;border:1px solid #2b2b2b;border-radius:999px;color:#cbd5e1;font-size:12px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .hero-cta{margin-top:14px}
+    /* 固定底部 WhatsApp bar（外觀同之前一致，只改點擊行為） */
+    .cta-bar{
+      position:fixed;bottom:0;left:0;width:100%;background:var(--accent);color:#fff;
+      text-align:center;padding:12px 10px;font-weight:600;font-size:16px;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      box-shadow:0 -2px 10px rgba(0,0,0,0.4);z-index:1000
+    }
+    .cta-bar a{background:#fff;color:#075E54;font-weight:700;padding:10px 22px;border-radius:8px;margin-top:6px;display:inline-block}
+    .cta-bar a:hover{filter:brightness(0.9)}
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .poster .frame{height:86vh}
+      .grid{grid-template-columns:1fr}
+      .kpis{grid-template-columns:1fr 1fr}
+    }
+
+    /* ====== Modal 表單（新加）====== */
+    .modal-backdrop{
+      position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:2000
+    }
+    .modal{background:#141414;border:1px solid #2a2a2a;border-radius:14px;padding:18px;max-width:520px;width:92%}
+    .modal h3{margin:0 0 10px 0;font-size:18px}
+    .modal p{margin:0 0 12px 0;color:#c9c9c9;font-size:13px}
+    .field{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+    .field label{font-size:13px;color:#cbd5e1}
+    .field input{
+      background:#0f0f0f;border:1px solid #2a2a2a;border-radius:10px;color:#fff;padding:12px 12px;outline:none
+    }
+    .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+    .btn-cancel{background:#2a2a2a;color:#ddd;border:1px solid #3a3a3a}
+    .btn-send{background:var(--accent);color:#fff;border:1px solid var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">免費上架抖音團購商城</div>
+      <div class="sub">餐飲與酒店專屬・$0 上架 ｜ 7–14 日上線 ｜ T+7 回款</div>
+    </header>
+
+    <section class="hero">
+      <div class="poster">
+        <a class="frame" href="douyin_flyer_heisei_neonbg_qr-1.png" target="_blank" rel="noopener">
+          <img src="douyin_flyer_heisei_neonbg_qr-1.png" alt="抖音團購免費上架 — 海報">
+        </a>
+        <div class="dl">
+          <a class="btn btn-ghost" href="douyin_flyer_heisei_neonbg_qr-1.png" download>下載海報（PNG）</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="lead">搶佔 <b>6 億＋</b> 流量紅利，讓你的餐廳上榜抖音《吃喝玩樂榜》。免費代辦上架、流程透明、結算安全。</p>
+        <div class="kpis">
+          <div class="kpi"><b>HK 300 萬</b><br><span>香港活躍用戶</span></div>
+          <div class="kpi"><b>7–14 日</b><br><span>完成上線</span></div>
+          <div class="kpi"><b>T+7</b><br><span>資金回款</span></div>
+        </div>
+        <div class="badges">
+          <span class="badge">$0 上架費</span>
+          <span class="badge">官方授權渠道</span>
+          <span class="badge">短片＋直播＋團購</span>
+        </div>
+        <!-- 上方 WhatsApp 按鈕：改為打開表單 -->
+        <div class="hero-cta">
+          <button class="btn btn-primary" id="openFormTop">WhatsApp 一鍵查詢</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="grid">
+        <div class="card">
+          <h3>入駐所需資料</h3>
+          <ul class="list">
+            <li><span class="tick">✔</span> 商業登記（BR）或公司註冊證（CI）</li>
+            <li><span class="tick">✔</span> 食牌及持牌人身份證</li>
+            <li><span class="tick">✔</span> 銀行戶口（港幣／美元）</li>
+            <li><span class="tick">✔</span> 餐廳門面與內部照片</li>
+            <li><span class="tick">✔</span> 連鎖品牌：商標註冊證</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>上架流程</h3>
+          <ol class="list">
+            <li>準備資料</li>
+            <li>提交入駐</li>
+            <li>7–14 日完成上架</li>
+            <li>T+7 回款入帳</li>
+          </ol>
+          <p style="color:#9aa0a6;margin-top:10px">
+            開放範圍：只限香港及澳門地區｜適用類別：餐廳／酒店／旅遊景點
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Gentle — 免費上架抖音團購商城（餐飲酒店專屬代辦）
+    </footer>
+  </div>
+
+  <!-- 固定 WhatsApp 底部 bar：改為打開表單 -->
+  <div class="cta-bar">
+    立即免費登記評估與代辦！Gentle 許正道 ｜ WhatsApp：9666 5858
+    <a href="javascript:void(0)" id="openFormBottom">打開 WhatsApp 查詢</a>
+  </div>
+
+  <!-- ====== Modal 表單（新加） ====== -->
+  <div class="modal-backdrop" id="formModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <h3 id="formTitle">WhatsApp 查詢資料</h3>
+      <p>請填以下資料（只作首次聯絡之用）：</p>
+
+      <div class="field">
+        <label for="biz">餐廳／景點／酒店名稱</label>
+        <input id="biz" type="text" placeholder="例如：旺角美食火鍋／XX 酒店／XX 景點">
+      </div>
+      <div class="field">
+        <label for="owner">負責人名稱</label>
+        <input id="owner" type="text" placeholder="例如：陳先生／Ms. Lee">
+      </div>
+      <div class="field">
+        <label for="ref">轉介人名稱</label>
+        <input id="ref" type="text" placeholder="例如：張生（如沒有可留空）">
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-cancel" id="closeForm">取消</button>
+        <button class="btn btn-send" id="sendWhatsApp">發送 WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 年份
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // ===== Modal 控制 =====
+    const modal = document.getElementById('formModal');
+    const openTop = document.getElementById('openFormTop');
+    const openBottom = document.getElementById('openFormBottom');
+    const closeBtn = document.getElementById('closeForm');
+    const sendBtn = document.getElementById('sendWhatsApp');
+
+    function openModal(){ modal.style.display = 'flex'; modal.setAttribute('aria-hidden','false'); }
+    function closeModal(){ modal.style.display = 'none'; modal.setAttribute('aria-hidden','true'); }
+
+    openTop.addEventListener('click', openModal);
+    openBottom.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e)=>{ if(e.target === modal) closeModal(); });
+
+    // ===== WhatsApp 組訊息並發送 =====
+    function urlencode(str){ return encodeURIComponent(str).replace(/%20/g, '+'); }
+
+    sendBtn.addEventListener('click', ()=>{
+      const biz   = document.getElementById('biz').value.trim();
+      const owner = document.getElementById('owner').value.trim();
+      const ref   = document.getElementById('ref').value.trim();
+
+      // 基礎訊息（你要求的文案基礎）
+      let msg = `你好，我叫${owner || '（未填名）'}，我想申請免費上架抖音團購，餐廳/酒店/景點名稱是${biz || '（未填名稱）'}`;
+      if(ref) msg += `，轉介人士${ref}`;
+      msg += '。';
+
+      const wa = `https://wa.me/85296665858?text=${urlencode(msg)}`;
+
+      // 開新視窗送出
+      window.open(wa, '_blank', 'noopener');
+      closeModal();
+    });
+  </script>
+</body>
+</html>
